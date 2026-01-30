@@ -1,0 +1,59 @@
+.new-sign-in-div {
+    position: fixed;
+top: 0;
+left: 0;
+bottom: 0;
+right: 0;
+    background-color: #0000008c;
+    opacity: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.new-sign-in {
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    /* min-width: 400px; */
+    padding: 20px;
+    width: 100%;
+
+    background-color: #fff;
+    color: navy;
+    position: relative;
+}
+
+.new-sign-in-header {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.new-sign-in-form {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.alter-sign-btn {
+    width: 100%;
+    color: #fff;
+    background-color: navy;
+    border-radius: 5px;
+    border: none;
+    padding: 10px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 10px 0;
+    margin-top: 5px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.alter-sign-btn:hover {
+    background: rgb(0, 0, 97);
+}

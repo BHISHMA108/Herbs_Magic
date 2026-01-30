@@ -1,0 +1,59 @@
+const mongoose = require("mongoose");
+const offerSchema  = new mongoose.Schema({
+    couponTitle:{
+        type:String,
+        required:true
+    },
+    couponID:{
+        type:String,
+        required:true
+    },
+    schedule:{
+        startDate:{
+            type:Date,
+            required:true
+        },
+        endDate:{
+            type:Date
+        },
+    },
+    bannerImage:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"Image",
+    },
+    applicableProducts:[{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"Product",
+    }],
+    targateAgeGroup:[{type:String}],
+    discountData:{
+        moneyOff:{
+            type:Boolean,
+            required:true,
+            default:false,
+        },
+        percentageOff:{
+            type:Boolean,
+            default:false,
+            required:true
+        },
+        discount:{
+            type:Number,
+            default:0,
+            required:true,
+        },
+    },
+    setBudget:{
+        type:Number,
+        default:0,
+        required:true,
+    },
+    couponStatus:{
+        type:Boolean,
+        default:true,
+        required:true,
+    },
+})
+
+const Offer = mongoose.model("Offer",offerSchema);
+module.exports = Offer;
